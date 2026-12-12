@@ -16,7 +16,7 @@ A lightweight Python script that connects to a Cisco Adaptive Security Appliance
 
 1. Clone this repository or download the files:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/anandbgith/cisco-asa-api-monitor.git
    cd cisco-asa-api-monitor
    ```
 
